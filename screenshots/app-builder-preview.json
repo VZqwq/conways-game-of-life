@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "康威生命游戏",
+      "hasCanvas": true,
+      "bodyTextLen": 164,
+      "bodyTextHash": "3bd04313cbaa4016fc21d6e2bb6de861aaab85859036ba32776e95c264f84e27",
+      "bodyTextPrefix": "康威生命游戏 B3/S23 代数 0 存活 5 播放 单步 清除 随机 速度 10 代/秒 循环边界 适配 滑翔机 高斯帕滑翔机",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "康威生命游戏",
+      "hasCanvas": true,
+      "bodyTextLen": 112,
+      "bodyTextHash": "a0b685b6049813033baff8b0cf68131c58c4e2d6a25c123995181e8637f83064",
+      "bodyTextPrefix": "康威生命游戏 B3/S23 代数 0 存活 5 播放 单步 清除 随机 速度 10 代/秒 循环边界 适配 滑翔机 高斯帕滑翔机",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
